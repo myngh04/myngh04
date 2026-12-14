@@ -1,9 +1,3 @@
-<div align="center">
-
-# Nguyen Gia Huy
-
-</div>
-
 ## About
 
 IT student at UIT - VNUHCM focused on **backend engineering** with **Java, Spring Boot, and PostgreSQL** — designing relational schemas, transactional business flows, automated test suites, and containerized CI/CD pipelines.
